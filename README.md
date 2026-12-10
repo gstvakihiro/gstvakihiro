@@ -1,12 +1,19 @@
 # Olá, eu sou o Gustavo Akihiro 👋
 
-Tenho 25 anos e estudo **Engenharia de Computação** na UNIFEV: concluí o 8º período e em 2027 vou para o 9º. Desenvolvo sistemas web completos, do banco de dados à interface, com **Python/Django**, **C#/.NET** e **React/Next.js**, e alguns deles já estão em uso por clientes reais.
+Tenho 25 anos e estudo **Engenharia de Computação** na UNIFEV desde 2023: concluí o 8º período e em 2027 vou para o 9º. Desenvolvo sistemas web completos, do banco de dados à interface, com **Python/Django**, **C#/.NET** e **React/Next.js**, e alguns deles já estão em uso por clientes reais.
 
 📅 **Disponível para novas oportunidades a partir de janeiro de 2027.**
 
+## Experiência 💼
+
+**Suporte Técnico N1 · Flash Net Brasil** · 2026<br>
+Atendimento a clientes por telefone e chat, diagnóstico remoto de problemas de conexão (lentidão, quedas e falta de sinal), configuração e verificação de roteadores e ONUs, e abertura e encaminhamento de chamados para o N2 e a equipe técnica de campo.
+
+**Estágio em Suporte de TI · Secretaria de Saúde de Votuporanga** · 2025 a janeiro de 2027<br>
+Montagem e manutenção de computadores, instalação e configuração de softwares, suporte técnico aos usuários e apoio à organização e ao funcionamento da infraestrutura de informática.
+
 ## Sobre mim 👤
 
-- Estagiário de Suporte de TI na Secretaria de Saúde de Votuporanga, até janeiro de 2027
 - Membro da equipe [CodEX](https://github.com/CodEX-Open)
 - Roteirista e entrevistador do [Eniac Cast](https://youtube.com/@eniacastunifev)
 - Diretor executivo da [Octabit](https://github.com/AtleticaOctabit)
@@ -96,5 +103,6 @@ Landing page usada nas inscrições de uma turma da Codex Academy, com formulár
 
 ## Contato 🌐
 
+[![Email](https://img.shields.io/badge/gstvakihiro@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvakihiro@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-akihiro-29127b298)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gstv_akihiro/)
