@@ -30,6 +30,17 @@ Montagem e manutenção de computadores, instalação e configuração de softwa
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 · repositório privado
 
+### DexForge · Pokédex com minijogo de liga
+Pokédex completa dos 1025 Pokémon, com busca por nome, tipo, jogo e geração, ficha com shiny, formas, evoluções e onde encontrar cada um, comparador e montador de times com análise de fraquezas. Tem um minijogo próprio: você monta um time por sorteio e enfrenta 5 adversários em batalhas animadas em pixel art, incluindo uma Liga do Dia com os mesmos sorteios para todo mundo. Com login pelo Google, a pessoa marca sua coleção, ganha XP, sobe de nível e desbloqueia títulos e conquistas. Tem 130 testes automatizados rodando a cada push.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+· [**ver o site**](https://dexforge-zeta.vercel.app) · [**ver o repositório**](https://github.com/gstvakihiro/DexForge)
+
 ### Arena Verão · reservas de quadras de areia
 Sistema para um centro esportivo de Beach Tennis e Vôlei de Praia. Impede reservas no mesmo horário, calcula o sinal de 50% e a regra de devolução, envia a confirmação pelo WhatsApp com o link da reserva e mostra ao dono o faturamento e a ocupação do dia. Tem 41 testes automatizados.
 
@@ -58,7 +69,6 @@ Landing page usada nas inscrições de uma turma da Codex Academy, com formulár
 · [**ver o site**](https://codex-academy-form.vercel.app/)
 
 ### Outros projetos
-- [**DexForge**](https://github.com/gstvakihiro/DexForge): Pokédex full stack em desenvolvimento, com FastAPI, Next.js, Redis, Docker e CI no GitHub Actions
 - [**ConcessionáriaJP**](https://github.com/gstvakihiro/ConcessionariaJP_Win): sistema desktop de gestão para concessionária, em C#, Windows Forms, SQL Server e Dapper
 
 ## Tecnologias 🧩
