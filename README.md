@@ -4,9 +4,11 @@ Tenho 25 anos e estudo **Engenharia de Computação** na UNIFEV desde 2023: conc
 
 📅 **Disponível para novas oportunidades a partir de janeiro de 2027.**
 
+🌐 **Portfólio:** [gstvakihiro.github.io](https://gstvakihiro.github.io) · [English version](https://gstvakihiro.github.io/en/)
+
 ## Experiência 💼
 
-**Suporte Técnico N1 · Flash Net Brasil** · 2026<br>
+**Suporte Técnico N1 · Flash Net Brasil** · 2026 até o momento<br>
 Atendimento a clientes por telefone e chat, diagnóstico remoto de problemas de conexão (lentidão, quedas e falta de sinal), configuração e verificação de roteadores e ONUs, e abertura e encaminhamento de chamados para o N2 e a equipe técnica de campo.
 
 **Estágio em Suporte de TI · Secretaria de Saúde de Votuporanga** · 2025 a janeiro de 2027<br>
@@ -15,10 +17,21 @@ Montagem e manutenção de computadores, instalação e configuração de softwa
 ## Sobre mim 👤
 
 - Membro da equipe [CodEX](https://github.com/CodEX-Open)
-- Roteirista e entrevistador do [Eniac Cast](https://youtube.com/@eniacastunifev)
+- Roteirista e entrevistador do [OctaCast](https://youtube.com/@eniacastunifev)
 - Diretor executivo da [Octabit](https://github.com/AtleticaOctabit)
 
 ## Projetos em destaque 🚀
+
+### Presidente · jogo de cartas multiplayer
+O clássico jogo de cartas Presidente num mundo de fantasia anime, direto no navegador. Dá para jogar com amigos em salas com link de convite ou contra bots com três níveis de IA, sendo que o mais difícil usa simulação Monte Carlo. O servidor roda em tempo real via WebSocket e valida cada jogada. Tem 52 testes automatizados.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+· [**jogar agora**](https://president-henna.vercel.app) · [**ver o repositório**](https://github.com/gstvakihiro/presidente)
 
 ### GenA · sistema de pedidos para padaria
 **Em uso por um cliente real.** Substituiu a folha de papel em que a padaria anotava à mão os pedidos recebidos pelo WhatsApp. Organiza os pedidos por empresa, cliente e horário de entrega, soma o que precisa ser produzido, controla os PIX a receber, mostra um painel de vendas e traça a melhor rota de entrega no mapa, com PDF para o entregador.
@@ -84,6 +97,7 @@ Landing page usada nas inscrições de uma turma da Codex Academy, com formulár
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge)
 
 **Frontend**<br>
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -95,6 +109,7 @@ Landing page usada nas inscrições de uma turma da Codex Academy, com formulár
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 **Ferramentas**<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -113,6 +128,7 @@ Landing page usada nas inscrições de uma turma da Codex Academy, com formulár
 
 ## Contato 🌐
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gstvakihiro.github.io-4FD1A5?style=for-the-badge&logo=githubpages&logoColor=white)](https://gstvakihiro.github.io)
 [![Email](https://img.shields.io/badge/gstvakihiro@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvakihiro@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-akihiro-29127b298)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gstv_akihiro/)
